@@ -71,7 +71,7 @@
     * [Node exporter の Textfile Collector 用メトリクスを YAML で定義して生成するツールを作ってみた](https://d.zinrai.net/posts/prom-textfile-exporter/)
     * [iptables の設定を YAML で管理するツールを作ってみた](https://d.zinrai.net/posts/iptables-yaml-config/)
     * [Linux にて検証用の一時的なネットワークインタフェースを設定するツールを作ってみた](https://d.zinrai.net/posts/linux-temporary-network-interface/)
-    * [Docker Compose の external volumes をホスト間で移行するツールを作ってみた](https://d.inrai.net/posts/docker-compose-external-volume-migration/)
+    * [Docker Compose の external volumes をホスト間で移行するツールを作ってみた](https://d.zinrai.net/posts/docker-compose-external-volume-migration/)
     * [OverlayFS を活用した chroot 環境を管理するツールを作ってみた](https://d.zinrai.net/posts/chroot-overlayfs-management-tool/)
     * [FreeBSD 標準の jail.conf(5) を活用した jail 管理ツールを作ってみた](https://d.zinrai.net/posts/freebsd-jailconf-builder/)
     * [システム連携で対象サーバーのコマンドを実行したいときに SSH を使わないツールを作ってみた](https://d.zinrai.net/posts/ssh-alternative-command-execution/)
