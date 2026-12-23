@@ -9,6 +9,8 @@
 
 ## 対外発表
 
+* [Ansible Night 2026: Re−CONNECT](https://ansible-users.connpass.com/event/406715/)
+    * [Ansible の Template モジュールで生成されるファイルをローカルにレンダリングするツールを OSS で公開しています](https://github.com/zinrai/ansible-template-render)
 * [JANOG49 Meeting](https://www.janog.gr.jp/meeting/janog49/)
     * [Clos Network Topology を運用するために、どのような取り組みをしていますか](https://www.janog.gr.jp/meeting/janog49/clos/)
     * [プログラム紹介「Clos Network Topologyを運用するために、どのような取り組みをしていますか」](https://www.janog.gr.jp/meeting/janog49/nl-009/)
